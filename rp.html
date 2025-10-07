@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Review & Rating Platform</title>
+<style>
+  body {
+    font-family: "Poppins", sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    margin: 0;
+    padding: 0;
+  }
+
+  header {
+    background-color: #1e293b;
+    text-align: center;
+    padding: 20px;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #38bdf8;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #1e293b;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.3);
+    padding: 20px;
+  }
+
+  .movie-info {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .movie-info img {
+    width: 180px;
+    border-radius: 10px;
+  }
+
+  .details {
+    flex: 1;
+  }
+
+  .details h2 {
+    color: #38bdf8;
+    margin: 0;
+  }
+
+  .details p {
+    margin: 10px 0;
+    color: #cbd5e1;
+  }
+
+  .rating {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 10px;
+  }
+
+  .star {
+    font-size: 25px;
+    cursor: pointer;
+    color: #64748b;
+    transition: 0.2s;
+  }
+
+  .star:hover,
+  .star.active {
+    color: #facc15;
+    transform: scale(1.2);
+  }
+
+  textarea {
+    width: 100%;
+    min-height: 80px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: none;
+    padding: 10px;
+    font-size: 1rem;
+    background-color: #334155;
+    color: #f1f5f9;
+  }
+
+  button {
+    background-color: #38bdf8;
+    color: #0f172a;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    background-color: #0ea5e9;
+  }
+
+  .reviews {
+    margin-top: 30px;
+  }
+
+  .review {
+    background: #334155;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+  }
+
+  .review .stars {
+    color: #facc15;
+  }
+
+  .no-reviews {
+    text-align: center;
+    color: #94a3b8;
+  }
+</style>
+</head>
+<body>
+
+<header>🎬 Movie Review & Rating Platform</header>
+
+<!-- Movie 1 -->
+<div class="container" data-movie="Inception">
+  <div class="movie-info">
+    <img src="https://m.media-amazon.com/images/I/71niXI3lxlL._AC_SY679_.jpg" alt="Inception">
+    <div class="details">
+      <h2>Inception (2010)</h2>
+      <p><strong>Director:</strong> Christopher Nolan</p>
+      <p><strong>Genre:</strong> Sci-Fi, Thriller</p>
+      <p><strong>Synopsis:</strong> A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO.</p>
+      
+      <div class="rating">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+
+      <textarea placeholder="Write your review here..."></textarea>
+      <button>Post Review</button>
+    </div>
+  </div>
+
+  <div class="reviews">
+    <h3>User Reviews</h3>
+    <div class="no-reviews">No reviews yet. Be the first to share your thoughts!</div>
+  </div>
+</div>
+
+<!-- Movie 2 -->
+<div class="container" data-movie="The Dark Knight">
+  <div class="movie-info">
+    <img src="https://m.media-amazon.com/images/I/51EbJjlLg9L._AC_SY679_.jpg" alt="The Dark Knight">
+    <div class="details">
+      <h2>The Dark Knight (2008)</h2>
+      <p><strong>Director:</strong> Christopher Nolan</p>
+      <p><strong>Genre:</strong> Action, Crime, Drama</p>
+      <p><strong>Synopsis:</strong> Batman faces the Joker, a criminal mastermind who plunges Gotham City into chaos.</p>
+      
+      <div class="rating">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+
+      <textarea placeholder="Write your review here..."></textarea>
+      <button>Post Review</button>
+    </div>
+  </div>
+
+  <div class="reviews">
+    <h3>User Reviews</h3>
+    <div class="no-reviews">No reviews yet. Be the first to share your thoughts!</div>
+  </div>
+</div>
+
+<!-- Movie 3 -->
+<div class="container" data-movie="Interstellar">
+  <div class="movie-info">
+    <img src="https://m.media-amazon.com/images/I/71yAzK4zZAL._AC_SY679_.jpg" alt="Interstellar">
+    <div class="details">
+      <h2>Interstellar (2014)</h2>
+      <p><strong>Director:</strong> Christopher Nolan</p>
+      <p><strong>Genre:</strong> Adventure, Drama, Sci-Fi</p>
+      <p><strong>Synopsis:</strong> A team of explorers travels through a wormhole in space in an attempt to ensure humanity's survival.</p>
+      
+      <div class="rating">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+
+      <textarea placeholder="Write your review here..."></textarea>
+      <button>Post Review</button>
+    </div>
+  </div>
+
+  <div class="reviews">
+    <h3>User Reviews</h3>
+    <div class="no-reviews">No reviews yet. Be the first to share your thoughts!</div>
+  </div>
+</div>
+
+<!-- Movie 4 -->
+<div class="container" data-movie="Avengers: Endgame">
+  <div class="movie-info">
+    <img src="https://m.media-amazon.com/images/I/81ExhpBEbHL._AC_SY679_.jpg" alt="Avengers Endgame">
+    <div class="details">
+      <h2>Avengers: Endgame (2019)</h2>
+      <p><strong>Director:</strong> Anthony & Joe Russo</p>
+      <p><strong>Genre:</strong> Action, Adventure, Drama</p>
+      <p><strong>Synopsis:</strong> After the devastating events of Infinity War, the Avengers assemble once more to undo Thanos' actions and restore balance to the universe.</p>
+      
+      <div class="rating">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+
+      <textarea placeholder="Write your review here..."></textarea>
+      <button>Post Review</button>
+    </div>
+  </div>
+
+  <div class="reviews">
+    <h3>User Reviews</h3>
+    <div class="no-reviews">No reviews yet. Be the first to share your thoughts!</div>
+  </div>
+</div>
+
+<!-- Movie 5 -->
+<div class="container" data-movie="The Shawshank Redemption">
+  <div class="movie-info">
+    <img src="https://m.media-amazon.com/images/I/51NiGlapXlL._AC_.jpg" alt="The Shawshank Redemption">
+    <div class="details">
+      <h2>The Shawshank Redemption (1994)</h2>
+      <p><strong>Director:</strong> Frank Darabont</p>
+      <p><strong>Genre:</strong> Drama</p>
+      <p><strong>Synopsis:</strong> Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.</p>
+      
+      <div class="rating">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+
+      <textarea placeholder="Write your review here..."></textarea>
+      <button>Post Review</button>
+    </div>
+  </div>
+
+  <div class="reviews">
+    <h3>User Reviews</h3>
+    <div class="no-reviews">No reviews yet. Be the first to share your thoughts!</div>
+  </div>
+</div>
+
+<script>
+  // For each movie container, handle rating and reviews independently
+  document.querySelectorAll('.container').forEach(container => {
+    const stars = container.querySelectorAll('.star');
+    const textarea = container.querySelector('textarea');
+    const button = container.querySelector('button');
+    const reviewsDiv = container.querySelector('.reviews');
+    let selectedRating = 0;
+
+    // Handle star clicks
+    stars.forEach(star => {
+      star.addEventListener('click', () => {
+        selectedRating = star.getAttribute('data-value');
+        stars.forEach(s => s.classList.remove('active'));
+        for (let i = 0; i < selectedRating; i++) {
+          stars[i].classList.add('active');
+        }
+      });
+    });
+
+    // Handle review submission
+    button.addEventListener('click', () => {
+      const text = textarea.value.trim();
+      if (selectedRating === 0) {
+        alert('Please select a rating before submitting.');
+        return;
+      }
+      if (text === "") {
+        alert('Please write a review before submitting.');
+        return;
+      }
+
+      const review = document.createElement('div');
+      review.classList.add('review');
+      review.innerHTML = `
+        <div class="stars">${'★'.repeat(selectedRating)}${'☆'.repeat(5 - selectedRating)}</div>
+        <p>${text}</p>
+      `;
+
+      const noReviewsMsg = container.querySelector('.no-reviews');
+      if (noReviewsMsg) noReviewsMsg.remove();
+      reviewsDiv.appendChild(review);
+
+      textarea.value = '';
+      selectedRating = 0;
+      stars.forEach(s => s.classList.remove('active'));
+    });
+  });
+</script>
+
+</body>
+</html>
